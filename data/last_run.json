@@ -1,23 +1,26 @@
 {
- "run": "2026-11-22T09:54:09-05:00",
- "tracks": [],
- "photos": [
+ "run": "2026-12-05T13:33:15-05:00",
+ "tracks": [
   {
-   "file": "IMG_4819.jpeg",
-   "date": "2026-11-22",
-   "gps": true
+   "file": "Saturday_Morning_Activity-enchanted_moss.gpx",
+   "date": "2026-12-05",
+   "km": 5.9,
+   "hikes": [
+    52
+   ],
+   "side_trail_km_new": 1.95
   },
   {
-   "file": "IMG_4820.jpeg",
-   "date": "2026-11-22",
-   "gps": true
-  },
-  {
-   "file": "IMG_4824.jpeg",
-   "date": "2026-11-22",
-   "gps": true
+   "file": "Saturday_Morning_Hiking-primrose warmup.gpx",
+   "date": "2026-12-05",
+   "km": 1.8,
+   "hikes": [
+    51
+   ],
+   "side_trail_km_new": 0.58
   }
  ],
+ "photos": [],
  "problems": [
   "IMG_7895.jpeg: no trip matched yet (date 2025-10-18); it will be matched when that day's GPX is uploaded",
   "IMG_7955.png: no trip matched yet (date 2025-10-29); it will be matched when that day's GPX is uploaded",
