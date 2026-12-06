@@ -1,17 +1,53 @@
 {
- "run": "2026-12-06T11:14:03-05:00",
- "tracks": [
+ "run": "2026-12-06T16:43:56-05:00",
+ "tracks": [],
+ "photos": [
   {
-   "file": "Sunday_Morning_Hiking-rock_side.gpx",
+   "file": "IMG_5020.jpeg",
    "date": "2026-12-06",
-   "km": 5.6,
-   "hikes": [
-    33
-   ],
-   "side_trail_km_new": 1.73
+   "gps": true
+  },
+  {
+   "file": "IMG_5021.jpeg",
+   "date": "2026-12-06",
+   "gps": true
+  },
+  {
+   "file": "IMG_5023.jpeg",
+   "date": "2026-12-06",
+   "gps": true
+  },
+  {
+   "file": "IMG_5025.jpeg",
+   "date": "2026-12-06",
+   "gps": true
+  },
+  {
+   "file": "IMG_5028.jpeg",
+   "date": "2026-12-06",
+   "gps": true
+  },
+  {
+   "file": "IMG_5035.jpeg",
+   "date": "2026-12-06",
+   "gps": true
+  },
+  {
+   "file": "IMG_5040.jpeg",
+   "date": "2026-12-06",
+   "gps": true
+  },
+  {
+   "file": "IMG_5044.jpeg",
+   "date": "2026-12-06",
+   "gps": true
+  },
+  {
+   "file": "IMG_5049.jpeg",
+   "date": "2026-12-06",
+   "gps": true
   }
  ],
- "photos": [],
  "problems": [
   "IMG_7895.jpeg: no trip matched yet (date 2025-10-18); it will be matched when that day's GPX is uploaded",
   "IMG_7955.png: no trip matched yet (date 2025-10-29); it will be matched when that day's GPX is uploaded",
