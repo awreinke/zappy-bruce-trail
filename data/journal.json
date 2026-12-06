@@ -217,6 +217,28 @@
    "hike": 52,
    "trails": "Oliver Creek Side Trail; Moss Haven Side Trail; Enchanted Forest Side Trail; 2nd Line ECL Side Trail",
    "saved_at": "2026-12-06T23:03:58.510Z"
+  },
+  "e57154ea32": {
+   "rating": 3,
+   "likes": [
+    "quiet",
+    "uphill",
+    "trees",
+    "running",
+    "sniffs"
+   ],
+   "trailhead": [
+    "parking"
+   ],
+   "potty_lots": [],
+   "apples": 1,
+   "berries": 1,
+   "bads": [],
+   "notes": "",
+   "hiked": "2026-12-06",
+   "hike": 33,
+   "trails": "Rockside Side Trail",
+   "saved_at": "2026-12-06T23:05:24.609Z"
   }
  }
 }
