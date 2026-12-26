@@ -1,18 +1,17 @@
 {
- "run": "2026-12-24T15:40:53-05:00",
- "tracks": [],
- "photos": [
+ "run": "2026-12-26T11:16:59-05:00",
+ "tracks": [
   {
-   "file": "IMG_5373.jpeg",
-   "date": "2026-12-24",
-   "gps": true
-  },
-  {
-   "file": "IMG_5375.jpeg",
-   "date": "2026-12-24",
-   "gps": true
+   "file": "Saturday_Morning_Activity-hockley.gpx",
+   "date": "2026-12-26",
+   "km": 5.7,
+   "hikes": [
+    46
+   ],
+   "side_trail_km_new": 2.73
   }
  ],
+ "photos": [],
  "problems": [
   "IMG_7895.jpeg: no trip matched yet (date 2025-10-18); it will be matched when that day's GPX is uploaded",
   "IMG_7955.png: no trip matched yet (date 2025-10-29); it will be matched when that day's GPX is uploaded",
